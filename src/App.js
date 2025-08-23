@@ -20,6 +20,7 @@ import {
 // Import your profile picture
 import ProfilePic from './generated-image.png';
 
+
 const Portfolio = () => {
   const [scrollY, setScrollY] = useState(0);
   const [isLoaded, setIsLoaded] = useState(false);
@@ -494,7 +495,7 @@ const Portfolio = () => {
             <a href="https://github.com/A-strangeman" target="_blank" rel="noopener noreferrer">
               <Github className="w-6 h-6 text-gray-400 hover:text-cyan-400 cursor-pointer transition-colors duration-300" />
             </a>
-            <a href="https://www.linkedin.com/in/roshan-gupta2001/" target="_blank" rel="noopener noreferrer">
+            <a href="linkedin.com/in/roshan-gupta2001/" target="_blank" rel="noopener noreferrer">
               <Linkedin className="w-6 h-6 text-gray-400 hover:text-cyan-400 cursor-pointer transition-colors duration-300" />
             </a>
             <a href="mailto:roshangupta2k58@gmail.com">
