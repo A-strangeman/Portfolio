@@ -13,7 +13,6 @@ import {
   Briefcase,
   Send,
   Brain,
-  Shield,
   Coffee,
   Bot
 } from 'lucide-react';
@@ -34,69 +33,61 @@ const Portfolio = () => {
 
   const projects = [
     {
-      title: "Coffee Sales Dashboard",
-      description: "Interactive Power BI dashboard analyzing coffee sales trends with advanced data modeling and KPI visualization.",
-      tech: ["Power BI", "SQL", "Data Analytics"],
+      title: 'Coffee Sales Dashboard',
+      description:
+        'Interactive Power BI dashboard analyzing coffee sales trends with advanced data modeling and KPI visualization.',
+      tech: ['Power BI', 'SQL', 'Data Analytics'],
       icon: <Coffee className="w-6 h-6" />,
-      color: "from-amber-400 to-orange-600",
-      link: "https://github.com/A-strangeman/Coffee-Sales-Dashboard" // TODO: replace with project link
+      color: 'from-amber-400 to-orange-600',
+      link: 'https://github.com/A-strangeman/Coffee-Sales-Dashboard', // TODO: replace with live project link if available
     },
     {
-      title: "Billing System",
-      description: "Developed a full-stack billing solution with MySQL integration, supporting product management, automated invoice generation, real-time calculations, and secure payment tracking. Designed with a responsive interface for practical business use.",
-      tech: ["MERN Stack", "MySQL", "Node.js"],
+      title: 'Billing System',
+      description:
+        'Developed a full-stack billing solution with MySQL integration, supporting product management, automated invoice generation, real-time calculations, and secure payment tracking. Designed with a responsive interface for practical business use.',
+      tech: ['MERN Stack', 'MySQL', 'Node.js'],
       icon: <Database className="w-6 h-6" />,
-      color: "from-green-400 to-blue-600",
-      link: "https://sulavtrader.netlify.app/make_bill" // TODO: replace with project link
+      color: 'from-green-400 to-blue-600',
+      link: 'https://sulavtrader.netlify.app/make_bill', // TODO: replace with your live project link if different
     },
     {
-      title: "Jarvis: AI Assistant",
-      description: "Python-based voice assistant to automate tasks like web browsing, playing music, sending emails, and fetching information using speech recognition and text-to-speech.",
-      tech: ["Python", "SpeechRecognition", "os & subprocess"],
+      title: 'Jarvis: AI Assistant',
+      description:
+        'Python-based voice assistant to automate tasks like web browsing, playing music, sending emails, and fetching information using speech recognition and text-to-speech.',
+      tech: ['Python', 'SpeechRecognition', 'os & subprocess'],
       icon: <Bot className="w-6 h-6" />,
-      color: "from-cyan-400 to-blue-600",
-      link: "https://github.com/A-strangeman/JARVIS-AI-Assistant" // TODO: replace with project link
+      color: 'from-cyan-400 to-blue-600',
+      link: 'https://github.com/A-strangeman/JARVIS-AI-Assistant',
     },
-    {
-      title: "Virtual Try-On Research",
-      description: "Research paper on virtual try-on technology using computer vision and machine learning algorithms.",
-      tech: ["Python", "OpenCV", "ML"],
-      icon: <Brain className="w-6 h-6" />,
-      color: "from-purple-400 to-pink-600",
-      link: "https://github.com/A-strangeman" // TODO: replace with project link
-    },
-    {
-      title: "Cybersecurity Driver Tool",
-      description: "Advanced driver enumeration tool for cybersecurity analysis and system vulnerability assessment.",
-      tech: ["Python", "Cybersecurity", "System Analysis"],
-      icon: <Shield className="w-6 h-6" />,
-      color: "from-red-400 to-orange-600",
-      link: "https://github.com/A-strangeman" // TODO: replace with project link
-    }
   ];
 
   const skills = [
-    { name: "Python", level: 90, icon: <Code className="w-5 h-5" /> },
-    { name: "SQL", level: 85, icon: <Database className="w-5 h-5" /> },
-    { name: "Power BI", level: 88, icon: <BarChart3 className="w-5 h-5" /> },
-    { name: "React.js", level: 82, icon: <Globe className="w-5 h-5" /> },
-    { name: "Node.js", level: 80, icon: <Code className="w-5 h-5" /> },
-    { name: "MongoDB", level: 78, icon: <Database className="w-5 h-5" /> },
-    { name: "MySQL", level: 85, icon: <BarChart3 className="w-5 h-5" /> },
-    { name: "Data Modeling", level: 87, icon: <Brain className="w-5 h-5" /> }
+    { name: 'Python', level: 90, icon: <Code className="w-5 h-5" /> },
+    { name: 'SQL', level: 85, icon: <Database className="w-5 h-5" /> },
+    { name: 'Power BI', level: 88, icon: <BarChart3 className="w-5 h-5" /> },
+    { name: 'React.js', level: 82, icon: <Globe className="w-5 h-5" /> },
+    { name: 'Node.js', level: 80, icon: <Code className="w-5 h-5" /> },
+    { name: 'MongoDB', level: 78, icon: <Database className="w-5 h-5" /> },
+    { name: 'MySQL', level: 85, icon: <BarChart3 className="w-5 h-5" /> },
+    { name: 'Data Modeling', level: 87, icon: <Brain className="w-5 h-5" /> },
+    { name: 'C++', level: 87, icon: <Code className="w-5 h-5" /> },
   ];
 
-  const FloatingCard = ({ children, className = "", delay = 0 }) => (
+  const FloatingCard = ({ children, className = '', delay = 0 }) => (
     <div
-      className={`transform transition-all duration-1000 ease-out ${isLoaded ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'} ${className}`}
+      className={`transform transition-all duration-1000 ease-out ${
+        isLoaded ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'
+      } ${className}`}
       style={{ transitionDelay: `${delay}ms` }}
     >
       {children}
     </div>
   );
 
-  const GlassCard = ({ children, className = "" }) => (
-    <div className={`backdrop-blur-xl bg-white/5 border border-white/10 rounded-2xl shadow-2xl hover:bg-white/10 transition-all duration-300 ${className}`}>
+  const GlassCard = ({ children, className = '' }) => (
+    <div
+      className={`backdrop-blur-xl bg-white/5 border border-white/10 rounded-2xl shadow-2xl hover:bg-white/10 transition-all duration-300 ${className}`}
+    >
       {children}
     </div>
   );
@@ -114,7 +105,7 @@ const Portfolio = () => {
               width: `${Math.random() * 4 + 1}px`,
               height: `${Math.random() * 4 + 1}px`,
               animationDelay: `${Math.random() * 2}s`,
-              animationDuration: `${Math.random() * 3 + 2}s`
+              animationDuration: `${Math.random() * 3 + 2}s`,
             }}
           />
         ))}
@@ -144,7 +135,11 @@ const Portfolio = () => {
             </div>
             <div className="hidden md:flex space-x-8">
               {['About', 'Projects', 'Skills', 'Contact'].map((item) => (
-                <a key={item} href={`#${item.toLowerCase()}`} className="hover:text-cyan-400 transition-colors duration-300">
+                <a
+                  key={item}
+                  href={`#${item.toLowerCase()}`}
+                  className="hover:text-cyan-400 transition-colors duration-300"
+                >
                   {item}
                 </a>
               ))}
@@ -159,13 +154,9 @@ const Portfolio = () => {
           <FloatingCard delay={200}>
             <div className="mb-6">
               <div className="w-32 h-32 mx-auto mb-8 relative">
-                <div className="absolute inset-0 bg-gradient-to-r from-cyan-400 to-purple-600 rounded-full animate-spin-slow opacity-75"></div>
+                <div className="absolute inset-0 bg-gradient-to-r from-cyan-400 to-purple-600 rounded-full animate-spin opacity-75" />
                 <div className="absolute inset-2 bg-gradient-to-r from-slate-900 to-slate-800 rounded-full flex items-center justify-center overflow-hidden">
-                  <img
-                    src={ProfilePic}
-                    alt="Roshan Gupta"
-                    className="w-32 h-32 object-cover rounded-full"
-                  />
+                  <img src={ProfilePic} alt="Roshan Gupta" className="w-32 h-32 object-cover rounded-full" />
                 </div>
               </div>
             </div>
@@ -178,15 +169,16 @@ const Portfolio = () => {
           </FloatingCard>
 
           <FloatingCard delay={600}>
-            <p className="text-xl md:text-2xl mb-8 text-gray-300">
-              Aspiring Data Analyst & Full Stack Developer
-            </p>
+            <p className="text-xl md:text-2xl mb-8 text-gray-300">Aspiring Data Analyst & Full Stack Developer</p>
           </FloatingCard>
 
           <FloatingCard delay={800}>
             <div className="flex flex-wrap gap-4 justify-center mb-12">
               {['Data Analytics', 'MERN Stack', 'Power BI'].map((skill) => (
-                <span key={skill} className="px-6 py-3 bg-gradient-to-r from-cyan-500/20 to-purple-500/20 backdrop-blur-xl border border-cyan-500/30 rounded-full text-cyan-300 hover:scale-105 transition-transform duration-300">
+                <span
+                  key={skill}
+                  className="px-6 py-3 bg-gradient-to-r from-cyan-500/20 to-purple-500/20 backdrop-blur-xl border border-cyan-500/30 rounded-full text-cyan-300 hover:scale-105 transition-transform duration-300"
+                >
                   {skill}
                 </span>
               ))}
@@ -199,7 +191,7 @@ const Portfolio = () => {
               className="group relative px-8 py-4 bg-gradient-to-r from-cyan-500 to-purple-600 rounded-full font-semibold text-white overflow-hidden hover:scale-105 transition-all duration-300"
             >
               <span className="relative z-10">Explore My Work</span>
-              <div className="absolute inset-0 bg-gradient-to-r from-purple-600 to-cyan-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="absolute inset-0 bg-gradient-to-r from-purple-600 to-cyan-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
             </button>
           </FloatingCard>
         </div>
@@ -210,7 +202,7 @@ const Portfolio = () => {
       </section>
 
       {/* About Section */}
-      <section id="about" className="py-24 relative">
+      <section id="about" className="py-24 relative scroll-mt-24">
         <div className="max-w-7xl mx-auto px-6">
           <FloatingCard>
             <h2 className="text-5xl font-bold text-center mb-16 bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent">
@@ -236,10 +228,10 @@ const Portfolio = () => {
             <FloatingCard delay={400}>
               <div className="grid grid-cols-2 gap-6">
                 {[
-                  { icon: <BarChart3 className="w-8 h-8" />, title: "Data Analytics", desc: "Power BI, Tableau, SQL" },
-                  { icon: <Code className="w-8 h-8" />, title: "Full Stack Dev", desc: "MERN, Python, Node.js" },
-                  { icon: <Database className="w-8 h-8" />, title: "Data Modeling", desc: "MySQL, MongoDB, ETL" },
-                  { icon: <Brain className="w-8 h-8" />, title: "Problem Solving", desc: "Algorithms, ML, AI" }
+                  { icon: <BarChart3 className="w-8 h-8" />, title: 'Data Analytics', desc: 'Power BI, Tableau, SQL' },
+                  { icon: <Code className="w-8 h-8" />, title: 'Full Stack Dev', desc: 'MERN, Python, Node.js' },
+                  { icon: <Database className="w-8 h-8" />, title: 'Data Modeling', desc: 'MySQL, MongoDB, ETL' },
+                  { icon: <Brain className="w-8 h-8" />, title: 'Problem Solving', desc: 'Algorithms, ML, AI' },
                 ].map((item, i) => (
                   <GlassCard key={i} className="p-6 text-center hover:scale-105 transition-transform duration-300">
                     <div className="text-cyan-400 mb-4 flex justify-center">{item.icon}</div>
@@ -254,7 +246,7 @@ const Portfolio = () => {
       </section>
 
       {/* Projects Section */}
-      <section id="projects" className="py-24 relative">
+      <section id="projects" className="py-24 relative scroll-mt-24">
         <div className="max-w-7xl mx-auto px-6">
           <FloatingCard>
             <h2 className="text-5xl font-bold text-center mb-16 bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent">
@@ -274,13 +266,14 @@ const Portfolio = () => {
                     {project.title}
                   </h3>
 
-                  <p className="text-gray-400 mb-6 leading-relaxed">
-                    {project.description}
-                  </p>
+                  <p className="text-gray-400 mb-6 leading-relaxed">{project.description}</p>
 
                   <div className="flex flex-wrap gap-2 mb-6">
                     {project.tech.map((tech, j) => (
-                      <span key={j} className="px-3 py-1 bg-cyan-500/20 text-cyan-300 rounded-full text-sm border border-cyan-500/30">
+                      <span
+                        key={j}
+                        className="px-3 py-1 bg-cyan-500/20 text-cyan-300 rounded-full text-sm border border-cyan-500/30"
+                      >
                         {tech}
                       </span>
                     ))}
@@ -304,7 +297,7 @@ const Portfolio = () => {
       </section>
 
       {/* Skills Section */}
-      <section id="skills" className="py-24 relative">
+      <section id="skills" className="py-24 relative scroll-mt-24">
         <div className="max-w-7xl mx-auto px-6">
           <FloatingCard>
             <h2 className="text-5xl font-bold text-center mb-16 bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent">
@@ -328,7 +321,7 @@ const Portfolio = () => {
                     <div
                       className="h-full bg-gradient-to-r from-cyan-400 to-purple-500 rounded-full transition-all duration-1000 ease-out"
                       style={{ width: isLoaded ? `${skill.level}%` : '0%' }}
-                    ></div>
+                    />
                   </div>
                 </GlassCard>
               </FloatingCard>
@@ -359,7 +352,7 @@ const Portfolio = () => {
                 <div className="space-y-6">
                   <div className="border-l-2 border-cyan-400/30 pl-6 pb-6">
                     <div className="text-lg font-semibold mb-2">Bachelor of Computer Science</div>
-                    <div className="text-cyan-400 mb-2">3rd Year - Current</div>
+                    <div className="text-cyan-400 mb-2">Final Year - Current</div>
                     <div className="text-gray-400">Specializing in Data Analytics and Full Stack Development</div>
                   </div>
                 </div>
@@ -389,7 +382,7 @@ const Portfolio = () => {
       </section>
 
       {/* Contact Section */}
-      <section id="contact" className="py-24 relative">
+      <section id="contact" className="py-24 relative scroll-mt-24">
         <div className="max-w-4xl mx-auto px-6">
           <FloatingCard>
             <h2 className="text-5xl font-bold text-center mb-16 bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent">
@@ -410,22 +403,22 @@ const Portfolio = () => {
                     {[
                       {
                         icon: <Mail className="w-5 h-5" />,
-                        label: "Email",
-                        value: "roshangupta2k58@gmail.com",
-                        link: "mailto:roshangupta2k58@gmail.com"
+                        label: 'Email',
+                        value: 'roshangupta2k58@gmail.com',
+                        link: 'mailto:roshangupta2k58@gmail.com',
                       },
                       {
                         icon: <Github className="w-5 h-5" />,
-                        label: "GitHub",
-                        value: "github.com/A-strangeman",
-                        link: "https://github.com/A-strangeman"
+                        label: 'GitHub',
+                        value: 'github.com/A-strangeman',
+                        link: 'https://github.com/A-strangeman',
                       },
                       {
                         icon: <Linkedin className="w-5 h-5" />,
-                        label: "LinkedIn",
-                        value: "https://www.linkedin.com/in/roshan-gupta2001/",
-                        link: "https://www.linkedin.com/in/roshan-gupta2001/"
-                      }
+                        label: 'LinkedIn',
+                        value: 'https://www.linkedin.com/in/roshan-gupta2001/',
+                        link: 'https://www.linkedin.com/in/roshan-gupta2001/',
+                      },
                     ].map((contact, i) => (
                       <a
                         key={i}
@@ -444,36 +437,48 @@ const Portfolio = () => {
                   </div>
                 </div>
 
+                {/* Contact Form (Formspree) */}
                 <div>
-                  <div className="space-y-6">
-                    <div>
-                      <input
-                        type="text"
-                        placeholder="Your Name"
-                        className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-lg focus:border-cyan-400 focus:outline-none transition-colors duration-300"
-                      />
-                    </div>
-                    <div>
-                      <input
-                        type="email"
-                        placeholder="Your Email"
-                        className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-lg focus:border-cyan-400 focus:outline-none transition-colors duration-300"
-                      />
-                    </div>
-                    <div>
-                      <textarea
-                        rows="4"
-                        placeholder="Your Message"
-                        className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-lg focus:border-cyan-400 focus:outline-none transition-colors duration-300 resize-none"
-                      ></textarea>
-                    </div>
+                  {/* Replace YOUR_FORM_ID with your actual Formspree form ID from the dashboard */}
+                  <form
+                    action="https://formspree.io/f/xkgzdywe" // TODO: put your real Formspree ID here
+                    method="POST"
+                    className="space-y-6"
+                  >
+                    {/* Honeypot field to prevent bots */}
+                    <input type="text" name="_gotcha" className="hidden" aria-hidden="true" tabIndex={-1} />
+
+                    {/* Optional custom subject for the email you receive */}
+                    <input type="hidden" name="_subject" value="New message from portfolio contact form" />
+
+                    <input
+                      type="text"
+                      name="name"
+                      placeholder="Your Name"
+                      required
+                      className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-lg focus:border-cyan-400 focus:outline-none transition-colors duration-300"
+                    />
+                    <input
+                      type="email"
+                      name="email"
+                      placeholder="Your Email"
+                      required
+                      className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-lg focus:border-cyan-400 focus:outline-none transition-colors duration-300"
+                    />
+                    <textarea
+                      name="message"
+                      rows={4}
+                      placeholder="Your Message"
+                      required
+                      className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-lg focus:border-cyan-400 focus:outline-none transition-colors duration-300 resize-none"
+                    />
                     <button
+                      type="submit"
                       className="w-full py-3 bg-gradient-to-r from-cyan-500 to-purple-600 rounded-lg font-semibold hover:scale-105 transition-transform duration-300 flex items-center justify-center gap-2"
-                      onClick={() => alert('Contact form submitted! (This is a demo)')}
                     >
                       Send Message <Send className="w-4 h-4" />
                     </button>
-                  </div>
+                  </form>
                 </div>
               </div>
             </GlassCard>
@@ -484,9 +489,7 @@ const Portfolio = () => {
       {/* Footer */}
       <footer className="py-12 border-t border-white/10">
         <div className="max-w-7xl mx-auto px-6 text-center">
-          <div className="text-gray-400 mb-4">
-            © 2025 Roshan Gupta. Crafted with passion and code.
-          </div>
+          <div className="text-gray-400 mb-4">© 2025 Roshan Gupta. Crafted with passion and code.</div>
           <div className="flex justify-center gap-6">
             <a href="https://github.com/A-strangeman" target="_blank" rel="noopener noreferrer">
               <Github className="w-6 h-6 text-gray-400 hover:text-cyan-400 cursor-pointer transition-colors duration-300" />
