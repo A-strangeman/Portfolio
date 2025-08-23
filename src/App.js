@@ -417,8 +417,8 @@ const Portfolio = () => {
                       {
                         icon: <Linkedin className="w-5 h-5" />,
                         label: 'LinkedIn',
-                        value: 'https://www.linkedin.com/in/roshan-gupta2001/',
-                        link: 'https://www.linkedin.com/in/roshan-gupta2001/',
+                        value: 'linkedin.com/in/roshan-gupta2001/',
+                        link: 'linkedin.com/in/roshan-gupta2001/',
                       },
                     ].map((contact, i) => (
                       <a
